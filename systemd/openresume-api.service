@@ -1,0 +1,16 @@
+[Unit]
+Description=OpenResume API Server
+After=network.target
+
+[Service]
+Type=simple
+User=%u
+WorkingDirectory=/path/to/openresume/api
+ExecStart=/usr/bin/python main.py
+Restart=always
+RestartSec=5
+StandardOutput=append:/var/log/openresume/api.log
+StandardError=append:/var/log/openresume/api.log
+
+[Install]
+WantedBy=multi-user.target

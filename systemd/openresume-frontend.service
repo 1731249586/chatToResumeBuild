@@ -1,0 +1,17 @@
+[Unit]
+Description=OpenResume Frontend
+After=network.target openresume-api.service
+Requires=openresume-api.service
+
+[Service]
+Type=simple
+User=%u
+WorkingDirectory=/path/to/openresume
+ExecStart=/usr/bin/npm run dev
+Restart=always
+RestartSec=5
+StandardOutput=append:/var/log/openresume/frontend.log
+StandardError=append:/var/log/openresume/frontend.log
+
+[Install]
+WantedBy=multi-user.target

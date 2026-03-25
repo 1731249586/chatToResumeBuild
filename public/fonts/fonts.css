@@ -1,0 +1,5 @@
+/* Default font - loaded at startup for form UI */
+@font-face {font-family: "Roboto"; src: url("/fonts/Roboto-Regular.ttf");}
+@font-face {font-family: "Roboto"; src: url("/fonts/Roboto-Bold.ttf"); font-weight: bold;}
+
+/* Additional fonts are lazy loaded on-demand via FontsLoader component */

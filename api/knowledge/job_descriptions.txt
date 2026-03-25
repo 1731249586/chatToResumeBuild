@@ -1,0 +1,27 @@
+职位描述词汇对照表
+
+## 技术类
+### 软件开发
+- 前端开发：React、Vue、Angular、HTML/CSS/JavaScript、TypeScript
+- 后端开发：Python、Java、Go、Node.js、Spring、Django
+- 移动开发：iOS、Android、Flutter、React Native
+- 架构：微服务、分布式系统、云原生
+
+### 数据相关
+- 数据分析：Python、R、SQL、Tableau、Power BI
+- 机器学习：TensorFlow、PyTorch、scikit-learn
+- 大数据：Hadoop、Spark、Kafka、Flink
+
+## 产品与设计
+- 产品经理：需求分析、PRD、Axure、原型设计
+- UI/UX：Figma、Sketch、AI、Photoshop
+- 用户研究：用户访谈、问卷调查、A/B 测试
+
+## 运营与市场
+- 运营：用户增长、活动策划、内容运营、社群运营
+- 市场：品牌营销、数字营销、SEO/SEM
+- 销售：客户开发、商务谈判、大客户管理
+
+## 管理类
+- 项目管理：PMO、敏捷开发、Scrum、Kanban
+- 团队管理：OKR、KPI、绩效评估、人才发展
